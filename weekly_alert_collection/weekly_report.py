@@ -30,6 +30,10 @@ MAPPING = {
     "DPS": ["Tech-L2-DataPlatforms", "Tech-Athlete-MLE"],
     "Marketing": ["Tech-AthleteRecord", "Tech-L2-AthleteRecord", "Tech-L2-Loyalty", "Tech-L2-SecuredAthlete",
                   "Tech-L2-ExternalCommunications", "Tech-L2-ContentManagementSystems"],
+    "Merchandising": ["Tech-A/R-DemandAndFulfillment", "Tech-CoreMerch", "Tech-EEMSupport",
+                  "Tech-MasterDataManagement", "Tech-Merch_Execution", "Tech-Merch_Planning",
+                  "Tech-MerchandisePlanning", "Tech-MerchORSSupport", "Tech-PricingAndPromotions",
+                  "Tech-ProductDevelopment", "Tech-MerchandisingPlanningandExecution", "Tech-Primo"],
 }
 LOOKUP = {g.lower(): s for s, gs in MAPPING.items() for g in gs}
 
