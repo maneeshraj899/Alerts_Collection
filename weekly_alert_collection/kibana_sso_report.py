@@ -119,7 +119,9 @@ def main():
 
     with sync_playwright() as p:
         try:
-            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=False)
+            ctx = p.chromium.launch_persistent_context(
+                PROFILE_DIR, channel="msedge", headless=False, chromium_sandbox=True
+            )
         except Exception as e:
             raise SystemExit(
                 f"Could not start Microsoft Edge: {e}\n"
